@@ -20,25 +20,9 @@ working on a proposal for making LLM assistants **cheaper to run without getting
 My brain is AuDHD, so my process looks like chaos and my output looks like a test suite.
 Both are true.
 
-```text
-~/varun $ cat now.txt
-building    RAG + agent systems, document extraction, an image/video gen studio
-researching LLM inference cost: same answers, fewer tokens
-learning    German (yes, I built an app for that too)
-hyperfocus  rotates without warning. currently: eval sets that are too small to trust
-```
+<p align="center"><img src="assets/now.svg" alt="Terminal: cat now.txt. Building RAG and agent systems; researching LLM inference cost; learning German; hyperfocus rotates without warning" width="100%"></p>
 
-### `varun --changelog`
-
-```diff
-+ v2026.12   AI engineer + researcher. shipping agents, writing the inference-cost proposal
-+ v2026.11   ReconPilot (AI explains, humans sign off) + an RL env where PPO fights (s, S)
-+ v2026.09   MARA: five agents, every sentence cited · Sprachweg: German, A0 → B2
-+ v2026.08   first full-time AI role · AxiomQuant: a C++20 backtester that catches its own lies
-+ v2026.04   StudyForge: notes in, cited textbook out
-+ v2026.xx   M.Sc. Computer Science, done ✓
-- v2025.xx   sleep schedule (deprecated, no replacement planned)
-```
+<p align="center"><img src="assets/changelog.svg" alt="Changelog: 2026.12 AI engineer and researcher; 2026.11 ReconPilot and inventory-rl-env; 2026.09 MARA and Sprachweg; 2026.08 first AI role and AxiomQuant; 2026.04 StudyForge; M.Sc. done; sleep schedule deprecated" width="100%"></p>
 
 ### things I've built
 
