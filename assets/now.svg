@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="Terminal: cat now.txt">
   <style>
-    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;white-space:pre}
     .k{fill:#7ee787}.v{fill:#e6edf3}.p{fill:#79c0ff}.d{fill:#8b949e}.h{fill:#ff7b72}.y{fill:#f2cc60}
     .l{opacity:0;animation:in .4s ease forwards}
     .l1{animation-delay:.3s}.l2{animation-delay:.9s}.l3{animation-delay:1.3s}.l4{animation-delay:1.7s}.l5{animation-delay:2.1s}.l6{animation-delay:2.5s}
